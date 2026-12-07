@@ -1,1 +1,1 @@
-This repository contains the open-source electronics design described in the MDPI paper titled "TrueDepth and Wireless Interfaces for Augmentative and Alternative Communication with AI-Assisted Word Prediction".
+This repository contains the open-source electronics design described in the MDPI paper titled "TrueDepth and Wireless Interfaces for Augmentative and Alternative Communication with AI-Assisted Word Prediction", which was accepted for publication.
