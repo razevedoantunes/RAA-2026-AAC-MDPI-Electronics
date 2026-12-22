@@ -1,2 +1,2 @@
 This repository contains the open-source electronics design described in the MDPI paper titled "TrueDepth and Wireless Interfaces for Augmentative and Alternative Communication with AI-Assisted Word Prediction", which was accepted for publication.
-Note: Reprogramming the XIAO ESP32-C6 board lies outside the intended operational workflow; if firmware programming is required, keep the jumper and SPST switch open (see Hardware_schematic.png and Expansion_four_relay_board.png) and disconnect any AA batteries or external power sources.
+Note: If XIAO ESP32-C6 board programming is required, keep the jumper and SPST switch open (see `Hardware_schematic.png` and `Expansion_four_relay_board.png`) and disconnect any AA batteries or external power sources.
