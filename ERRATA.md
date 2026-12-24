@@ -1,4 +1,5 @@
-# Correction Record — Figure 8 left ('Hardware_schematic.png') and Figure 10 ('Expansion_four_relay_board.png')
+
+Correction Record — Figure 8 left ('Hardware_schematic.png') and Figure 10 ('Expansion_four_relay_board.png')
 
 - *Article:* TrueDepth and Wireless Interfaces for Augmentative and Alternative Communication with AI-Assisted Word Prediction (DOI:10.3390/electronics15235755, published: 7 December 2026, license: CC BY version, 2).
 - *Scope:* Minor technical error in Figure 8(left) and Figure 10; no impact on the study's conclusions.
